@@ -85,6 +85,9 @@ dl{row-gap:0}
 dt,dd{padding:9px 0;border-bottom:1px solid #ffd6e7}
 .mint dt,.mint dd{border-bottom-color:#d0eee7}
 dt:last-of-type,dd:last-of-type{border-bottom:0}
+.contact{display:flex;justify-content:center;gap:10px}
+.contact .ig{margin:0;padding:12px 18px}
+.contact .dm{background:#c4f0e9;color:#0d332d}
 #zoom{position:fixed;inset:0;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:16px}
 #zoom[hidden]{display:none}
 #zoom img{max-width:100%;max-height:100%}
@@ -103,7 +106,7 @@ dt:last-of-type,dd:last-of-type{border-bottom:0}
 <summary><span class="mini" style="background:#8ed8d0"><img src="poster-scandal.jpg" alt=""></span><div class="tx"><h2><span class="club">스윙스캔들</span> 중급</h2><small>1/9 개강 · 토 17:00</small><em></em></div></summary>
 <div class="open"><button type="button" class="big" aria-label="포스터 크게 보기"><img src="poster-scandal.jpg" alt="스윙스캔들 중급 포스터"></button><dl><dt>날짜</dt><dd>1/9 · 16 · 23 · 30<br>2/13 · 20 (토)<br>2/6 휴강</dd><dt>졸파</dt><dd>3/6</dd><dt>시간</dt><dd>17:00~19:00</dd><dt>장소</dt><dd>사당 인근 연습실</dd></dl><a class="apply" href="https://cafe.naver.com/f-e/cafes/14933600/articles/103068?menuid=570&amp;referrerAllArticles=false" target="_blank" rel="noopener">자세히 보기</a></div>
 </details>
-<a class="ig" href="https://www.instagram.com/jijing_lindyhop" target="_blank" rel="noopener">인스타그램</a>
+<div class="contact"><a class="ig dm" href="https://ig.me/m/jijing_lindyhop" target="_blank" rel="noopener">DM 문의하기</a><a class="ig" href="https://www.instagram.com/jijing_lindyhop" target="_blank" rel="noopener">인스타그램</a></div>
 <section class="past" hidden><h3>지난 수업</h3><ul></ul></section>
 
 </div>
@@ -116,7 +119,7 @@ btn.style.background=it.querySelector('.mini').style.background;
 n.textContent=it.querySelector('h2').innerText.replace(/\s+/g,' ');d.textContent=it.dataset.dates;
 li.append(btn,n,d);ul.append(li);if(started)it.remove();past.hidden=false});
 const left=document.querySelector('.it');
-if(!left)document.querySelector('.ig').insertAdjacentHTML('beforebegin','<p class="soon">다음 수업 준비 중이에요</p>')})();
+if(!left)document.querySelector('.contact').insertAdjacentHTML('beforebegin','<p class="soon">다음 수업 준비 중이에요</p>')})();
 </script>
 <div id="zoom" hidden><img alt=""><button type="button">닫기</button></div>
 <script>
