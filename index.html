@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지징 린디합 강습 안내</title>
+<meta name="claude:search" content="지징의 린디합 스윙댄스 강습을 소개하는 빈티지 스윙 스타일 페이지입니다. 티켓 모양 수업 카드를 펼치면 일정, 신청 버튼, 포스터가 보입니다. 모바일용 펼침 목록 형태입니다.">
+<style>
+@font-face{font-family:Paperlogy;src:url(Paperlogy-4Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-6SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-7Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Paperlogy;src:url(Paperlogy-8ExtraBold.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:Pretendard;src:url(Pretendard-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Pretendard;src:url(Pretendard-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--bg:#f3e6c8;--paper:#fdf6e3;--wine:#6e1f2b;--ink:#2e1a14;--sub:#6b4c3b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Paperlogy,-apple-system,"Apple SD Gothic Neo",sans-serif;line-height:1.45;word-break:keep-all}
+main{max-width:440px;margin:0 auto;padding-bottom:28px}
+header{position:relative;overflow:hidden;background:var(--wine);color:var(--paper);padding:18px 20px 16px;border-bottom:5px double var(--bg)}
+header::after{content:"";position:absolute;right:-34px;top:-20px;width:128px;height:128px;border-radius:50%;background:radial-gradient(circle,#f3e6c8 0 4px,#c9973f 5px 20px,transparent 21px),repeating-radial-gradient(circle,#1c100c 0 3px,#35211a 4px 5px)}
+header h1{font-weight:700;font-size:28px}
+header p{font-size:14px;font-weight:600}
+.list{padding:16px 16px 0}
+.it{position:relative;background:var(--paper);border:2px solid var(--wine);border-radius:14px;margin-bottom:14px}
+summary{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;padding:12px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.mini{display:block;width:104px;height:130px;border-radius:6px;overflow:hidden}
+.mini img{display:block;width:100%;height:100%;object-fit:contain}
+.tx h2{display:block;font-size:22px;font-weight:800;line-height:1.3;color:var(--wine)}
+.tx small{display:block;margin-top:6px;font-size:14px;font-weight:600;color:var(--sub)}
+.tx em{display:inline-block;margin-top:10px;padding:4px 12px;border:1px solid var(--wine);border-radius:20px;font-style:normal;font-size:14px;font-weight:600;color:var(--wine)}
+.tx em::after{content:"";display:block;width:10px;height:10px;border:solid var(--wine);border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg)}
+details[open] .tx em::after{transform:translateY(2px) rotate(225deg)}
+details[open] .mini,details[open] .tx small{display:none}
+details[open] summary{grid-template-columns:minmax(0,1fr)}
+details[open] .tx{display:flex;justify-content:space-between;align-items:center;gap:8px}
+details[open] .tx em{margin:0;white-space:nowrap}
+.open{position:relative;border-top:2px dashed var(--wine);padding:14px}
+.open::before,.open::after{content:"";position:absolute;top:-10px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--wine)}
+.open::before{left:-11px;clip-path:inset(0 0 0 50%)}
+.open::after{right:-11px;clip-path:inset(0 50% 0 0)}
+dl{display:grid;grid-template-columns:48px 1fr;row-gap:4px;font-size:16px;margin-bottom:12px}
+dt{color:var(--sub)}
+dd{font-weight:600}
+.apply{display:block;background:var(--wine);color:var(--paper);border-radius:10px;padding:14px;text-align:center;font-weight:700;font-size:16px;text-decoration:none}
+.big{display:block;width:100%;margin-top:14px;padding:0;border:0;background:none;cursor:pointer}
+.big img{display:block;max-width:100%;max-height:440px;margin:0 auto;border-radius:8px}
+.apply,button{font-family:inherit}
+.apply{font-size:22px}
+.tx em{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;padding:0;border-radius:50%;font-size:9px;line-height:1;position:absolute;right:16px;top:50%;transform:translateY(-50%);margin:0;border:0}
+summary{position:relative;padding-right:46px}
+.big{margin:0 0 14px}
+.tx small,dl{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;letter-spacing:0}
+.tx small{font-size:15px;font-weight:500}
+dl{font-size:17px;line-height:1.6;row-gap:6px}
+dd{font-weight:500}
+dt{font-weight:500}
+.ig{display:block;text-align:center;padding:12px;font-size:14px;font-weight:700;color:var(--wine)}
+:root{--bg:#fffbf9;--paper:#fff;--wine:#b83560;--ink:#4a3038;--sub:#7d5a66}
+body{background-image:linear-gradient(#ffe3ee 1px,transparent 1px),linear-gradient(90deg,#ffe3ee 1px,transparent 1px);background-size:22px 22px}
+header{overflow:visible;text-align:center;background:#ffd6e7;color:#4a3038;margin:16px 16px 0;border:0;border-radius:28px;padding:22px 16px 20px}
+header p{color:#4a3038}
+header::after,header::before{content:none}
+.it{border:2px solid #fc8ea7;border-radius:26px;box-shadow:0 6px 0 #ffd6e7;margin-bottom:20px}
+.it.mint{border-color:#8fcfc1;box-shadow:0 6px 0 #d0eee7;--wine:#157064;--ink:#1f3d38;--sub:#4b6e68;color:var(--ink)}
+.open{border-top:1.5px dotted #ffb3d0}.open::before,.open::after{display:none}
+.mini,.big img{border-radius:18px}
+.apply{background:#fc8ea7;color:#3d1520;border-radius:40px;box-shadow:0 4px 0 #ffcde2;margin-bottom:4px}
+.ig{width:fit-content;margin:0 auto;padding:10px 18px;background:#fdf2b4;color:#4a3038;border-radius:30px;text-decoration:none}
+.it.mint .apply{background:#8fd9d0;color:#0d332d;box-shadow:0 4px 0 #cdeee9}
+.it.mint .open{border-top-color:#8fcfc1}
+.past{margin:22px 0 4px}
+.past h3{font-size:16px;font-weight:700;margin-bottom:10px;text-align:center}
+.past ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none}
+.past li{background:var(--paper);border:2px solid #ffd6e7;border-radius:18px;padding:8px;text-align:center}
+.past .big{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:3/4}
+.past .big img{width:100%;height:100%;max-height:none;object-fit:contain;border-radius:0}
+.past b{display:block;margin-top:8px;font-size:15px;font-weight:700;line-height:1.3}
+.past span{display:block;margin-top:2px;font-family:Pretendard,sans-serif;font-size:13px;font-weight:500;color:var(--sub)}
+.past[hidden]{display:none}
+.soon{text-align:center;padding:14px;font-weight:700}
+h2 .club{display:block;font-size:16px;font-weight:700;margin-bottom:2px}
+.tx h2{font-size:26px}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:16px}
+#zoom[hidden]{display:none}
+#zoom img{max-width:100%;max-height:100%}
+#zoom button{position:absolute;top:12px;right:12px;padding:8px 14px;border:0;border-radius:20px;background:#fff;color:#000;font-size:14px;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<header><h1>지징 JiJing</h1><p>강습일정</p></header>
+<div class="list">
+<details class="it" data-start="2027-01-03T15:00:00+09:00" data-dates="1/3 · 10 · 17 (일)" open>
+<summary><span class="mini" style="background:#1c1c1c"><img src="poster-charleston.webp" alt=""></span><div class="tx"><h2><span class="club">스윙프렌즈</span> 찰스턴베이직</h2><small>1/3 개강 · 일 15:00</small><em></em></div></summary>
+<div class="open"><button type="button" class="big" aria-label="포스터 크게 보기"><img src="poster-charleston.webp" alt="스윙프렌즈 찰스턴베이직 포스터"></button><dl><dt>날짜</dt><dd>1/3 · 1/10 · 1/17 (일)</dd><dt>시간</dt><dd>15:00~17:00</dd><dt>장소</dt><dd>스윙타임</dd></dl><a class="apply" href="https://www.swingfriends.com/shop_view/?idx=298" target="_blank" rel="noopener">자세히 보기</a></div>
+</details>
+<details class="it mint" data-start="2027-01-09T17:00:00+09:00" data-dates="1/9 ~ 3/6 (토)">
+<summary><span class="mini" style="background:#8ed8d0"><img src="poster-scandal.jpg" alt=""></span><div class="tx"><h2><span class="club">스윙스캔들</span> 중급</h2><small>1/9 개강 · 토 17:00</small><em></em></div></summary>
+<div class="open"><button type="button" class="big" aria-label="포스터 크게 보기"><img src="poster-scandal.jpg" alt="스윙스캔들 중급 포스터"></button><dl><dt>날짜</dt><dd>1/9 · 16 · 23 · 30<br>2/13 · 20 (토)<br>2/6 휴강</dd><dt>졸파</dt><dd>3/6</dd><dt>시간</dt><dd>17:00~19:00</dd><dt>장소</dt><dd>사당 인근 연습실</dd></dl><a class="apply" href="https://cafe.naver.com/f-e/cafes/14933600/articles/103068?menuid=570&amp;referrerAllArticles=false" target="_blank" rel="noopener">자세히 보기</a></div>
+</details>
+<a class="ig" href="https://www.instagram.com/jijing_lindyhop" target="_blank" rel="noopener">인스타그램</a>
+<section class="past" hidden><h3>지난 수업</h3><ul></ul></section>
+
+</div>
+</main>
+<script>
+(()=>{const SAMPLE=false,past=document.querySelector('.past'),ul=past.querySelector('ul');
+document.querySelectorAll('.it').forEach(it=>{const started=Date.now()>=Date.parse(it.dataset.start);if(!started&&!SAMPLE)return;
+const li=document.createElement('li'),btn=started?it.querySelector('.big'):it.querySelector('.big').cloneNode(true),n=document.createElement('b'),d=document.createElement('span');
+btn.style.background=it.querySelector('.mini').style.background;
+n.textContent=it.querySelector('h2').innerText.replace(/\s+/g,' ');d.textContent=it.dataset.dates;
+li.append(btn,n,d);ul.append(li);if(started)it.remove();past.hidden=false});
+const left=document.querySelector('.it');
+if(left)left.open=true;else document.querySelector('.ig').insertAdjacentHTML('beforebegin','<p class="soon">다음 수업 준비 중이에요</p>')})();
+</script>
+<div id="zoom" hidden><img alt=""><button type="button">닫기</button></div>
+<script>
+let last;const z=document.getElementById('zoom'),zi=z.querySelector('img');
+document.querySelectorAll('.big').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');zi.src=i.src;zi.alt=i.alt;z.hidden=false;last=b;z.querySelector('button').focus()}));
+const shut=()=>{if(z.hidden)return;z.hidden=true;last&&last.focus()};
+z.addEventListener('click',shut);
+addEventListener('keydown',e=>{if(e.key==='Escape')shut();if(e.key==='Tab'&&!z.hidden){e.preventDefault();z.querySelector('button').focus()}});
+</script>
+</body>
+</html>
